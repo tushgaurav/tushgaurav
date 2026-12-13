@@ -19,6 +19,7 @@ Check out my [site](https://tushgaurav.com), [X](https://x.com/tushgaurav), [Mas
 - **[Layer1](https://layer1.nodebench.com)** — Your printer deserves a better screen
 - **[Zplane](https://zplane.nodebench.com)** — 3D printer slicer that runs entirely in your browser
 - **[OctoPrint-Pushover](https://github.com/tushgaurav/OctoPrint-Pushover)** — Pushover notifications for OctoPrint
+- **[GlamBot](https://glambot.space)** — 6-axis robotic arm for cinematic slow-motion capture at events
 - **[EliteEC-SDK](https://github.com/tushgaurav/EliteEC-SDK)** — Python SDK for Elite Robots EC series cobots
 - **[Checkweigher](https://github.com/tushgaurav/checkweigher)** — Real-time monitoring and analytics for industrial checkweighers
 
